@@ -130,9 +130,11 @@ This project is deployed using **Streamlit Cloud**.
 ---
 
 ## 👨‍💻 Author
-**Aniket Verma**  
-Machine Learning & Data Science Enthusiast  
-
+**Aniket Verma**  aniketverma031
+**Harsh Kumar**   bakshi-harsh
+**Vansh Pratap Gautam** 
+**Kapil Upadhyay** 
+ 
 ---
 
 ## 🤝 Contributions
